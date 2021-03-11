@@ -30,3 +30,5 @@
 [[desenhar]]
 
 [[saudade]]
+
+[[lealdade]]
