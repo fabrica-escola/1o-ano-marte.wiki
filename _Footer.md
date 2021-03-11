@@ -1,0 +1,1 @@
+quem decide o que é ruim?
