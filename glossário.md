@@ -20,6 +20,7 @@ Como formatar as coisas aqui com [dicas da Letícia](https://github.com/leticiad
 [[tempo]]
 
 [[aleatório]]
+
 [[imaturo]]
 
 [[Paixão]]
@@ -43,3 +44,8 @@ Como formatar as coisas aqui com [dicas da Letícia](https://github.com/leticiad
 [[moralidade]]
 
 [[calado]]
+
+---
+[Fábrica Escola de Humanidades](http://github.com/fabrica-escola)
+
+<a href="http://github.com/fabrica-escola">Fábrica Escola de Humanidades</a>
