@@ -6,3 +6,5 @@
 [[algoritmo]]
 
 [[racionalidade]]
+
+[[Paixão]]
