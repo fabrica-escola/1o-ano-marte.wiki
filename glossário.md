@@ -1,4 +1,4 @@
-## O que é um glossário?
+## O que é este glossário?
 
 ---
 [[neutro]]
