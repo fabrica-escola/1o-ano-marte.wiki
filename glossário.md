@@ -17,6 +17,8 @@
 
 [[tempo]]
 
+[[ansiedade]]
+
 [[visão]]
 
 [[gentileza]]
