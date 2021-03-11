@@ -6,12 +6,4 @@ _é se sentir preso em si mesmo, é aquilo que não me deixa dormir direito só 
 
 "Preocupação intensa, excessiva e persistente e medo de situações cotidianas. Podem ocorrer frequência cardíaca elevada, respiração rápida, sudorese e sensação de cansaço."
 
-*ansiedade*
-substantivo feminino
-1.
-grande mal-estar físico e psíquico; aflição, agonia.
-"a demora no atendimento causava-lhe a."
-2.
-FIGURADO (SENTIDO)•FIGURADAMENTE
-desejo veemente e impaciente.
-"com grande a. aguardava o seu casamento"
+sua ansiedade está mentindo pra você. você não é um incômodo. seu cabelo não está estranho. essa roupa lhe cai bem. ninguém está rindo de você. tomar remédio não te torna incapaz. o mundo ainda tem ar. tem muita gente querendo te abraçar. ansiosos também conseguem amar. nenhuma crise é eterna. [@akapoeta](https://www.instagram.com/akapoeta/)
