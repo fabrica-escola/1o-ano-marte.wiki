@@ -6,3 +6,4 @@ Serem estupidos, **sem cultura e ignorante**s, de não saberem oque se passa por
 
 **''Debater como ignaro é se expor à violência, pois o mesmo vai afrontar o juízo, e ainda cantar vitória" - Elank Lewer**
   
+ignaro pode ser aguem estrangeiro da sua cidade que não entende ou não sabe da cultura nativa? talvez 
