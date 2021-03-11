@@ -1,0 +1,1 @@
+É o oposto de arrogância, é não ser vaidoso 
