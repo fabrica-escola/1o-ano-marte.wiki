@@ -2,4 +2,4 @@
 
 Olá! se você tem uma palavra entre _underlines_ ou asteriscos duplos: **negrito**
 
-[[glossário_índice]]
+[[glossário]]
