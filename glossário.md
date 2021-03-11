@@ -17,6 +17,8 @@
 
 [[tempo]]
 
+[[Paixão]]
+
 [[ansiedade]]
 
 [[visão]]
