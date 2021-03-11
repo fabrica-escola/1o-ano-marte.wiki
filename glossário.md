@@ -34,4 +34,7 @@
 [[saudade]]
 
 [[lealdade]]
+
 [[humildade]]
+
+[[moralidade]]
