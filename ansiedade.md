@@ -1,0 +1,1 @@
+_ansiedade_ _(s.f.)_
