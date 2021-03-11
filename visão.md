@@ -1,0 +1,1 @@
+um dos cinco sentidos. literal ou não.
