@@ -1,0 +1,1 @@
+aversão/raiva intensa
