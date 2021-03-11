@@ -12,3 +12,5 @@
 [[ódio]]
 
 [[ignorância]]
+
+[[tempo]]
