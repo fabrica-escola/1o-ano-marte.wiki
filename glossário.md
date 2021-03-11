@@ -7,4 +7,4 @@
 
 [[racionalidade]]
 
-[[Paixão]]
+[[mau]]
