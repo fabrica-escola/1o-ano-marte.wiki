@@ -4,3 +4,5 @@
 [[neutro]]
 
 [[algoritmo]]
+
+[[racionalidade]]
