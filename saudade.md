@@ -1,0 +1,1 @@
+a saudade é um sentimento de afastamento de um lugar, de uma pessoa ou de algo que já passou como uma lembrança da sua infância que você queria passar de novo.
