@@ -8,3 +8,5 @@
 [[racionalidade]]
 
 [[mau]]
+
+[[ódio]]
