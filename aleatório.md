@@ -1,1 +1,2 @@
-o que não é aleatório ? 
+
+Aleatório, e o que não é aleatório? Porque um utensílio de alumínio com 4 dentes, é aleatório para alguns indígenas que costumam comer com a mão, mas para as pessoas que usam um garfo não é nada aleatório. Acho que tudo se torna aleatório por um ponto de vista
