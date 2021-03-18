@@ -1,0 +1,1 @@
+Mau é tudo aquilo que, sendo concreto ou abstrato, provoca efeitos negativos em algo ou alguém. Mau é relativo, portanto, pode ser julgado através de um senso comum, baseado na época, contexto e sociedade em que está sendo aplicado; 
