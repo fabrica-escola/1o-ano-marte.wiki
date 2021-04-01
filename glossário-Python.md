@@ -1,6 +1,4 @@
-[[size()]]
-
-[[width & height]]
+[[size()]] - tamanho da àrea de desenho ver depois [[width]] e [[height]]
 
 [[setup()]]
 
@@ -8,8 +6,10 @@
 
 [[como indicar cores?]]
 
-[[background()]]
+[[background()]] - fundo com cor
 
-[[fill()]]
+[[fill()]] - preenchimento com cor (ver depois [[noFill()]]]
 
-[[stroke()]]
+[[stroke()]] - traço/contorno com cor
+
+[[random()]] tem a ver com [[aleatorio]]!
